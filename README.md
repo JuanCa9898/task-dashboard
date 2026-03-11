@@ -4,7 +4,7 @@ A full featured task dashboard application.
 
 ## Live Demo
 
-Coming soon!
+https://task-dashboard-chi-swart.vercel.app
 
 ## Features
 
