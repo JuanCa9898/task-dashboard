@@ -2,6 +2,11 @@
 
 A dashboard-style task management application built with react, featuring task priority, filtering and real time counter of tasks completed, and active. 
 
+## Preview
+
+<img width="1000" height="400" alt="image" src="https://github.com/user-attachments/assets/04ad0950-aa8c-4bf5-84f6-532cf7328372" />
+
+
 ## Live Demo
 
 https://task-dashboard-chi-swart.vercel.app
